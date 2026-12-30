@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Nehal Hamada</h1>
 
 <h3 align="center">
-Frontend Developer | React.js Developer | Currently Learning Next.js
+Frontend Engineer 
 </h3>
 
 <p align="center">
@@ -24,12 +24,11 @@ I enjoy transforming ideas into clean, maintainable, and high-performance interf
 
 ## 👩‍💻 About Me
 
-- 💼 Frontend Developer with hands-on experience in React.js and TypeScript
-- 🚀 Passionate about building scalable, responsive, and user-friendly web applications
-- 🌱 Currently learning Next.js
-- 🎓 Completed the ITI Frontend Development Scholarship
-- ⚡ Focused on clean architecture, reusable components, and maintainable code
-- 🤝 Open to Frontend opportunities and open-source collaboration 
+- Frontend Developer with hands-on experience in React.js and Next.js
+- Passionate about building scalable, responsive, and user-friendly web applications
+- Completed the ITI Frontend Development Scholarship
+- Focused on clean architecture, reusable components, and maintainable code
+- Open to open-source collaboration 
 
 ---
 
@@ -38,7 +37,7 @@ I enjoy transforming ideas into clean, maintainable, and high-performance interf
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,redux,vite,git,github,figma,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,next,redux,vite,git,github,figma,vscode"/>
 
 </p>
 
@@ -48,11 +47,12 @@ I enjoy transforming ideas into clean, maintainable, and high-performance interf
 - Redux Toolkit
 - TanStack Query
 - Zustand
-- React Hook Form
-- Zod
+- Zod /  React Hook Form
 - Axios
 - Material UI
 - Shadcn UI
+- Bootstrap
+- Tailwind
 
 ---
 
@@ -79,13 +79,9 @@ Employee management system built using JavaScript, Bootstrap, and JSON Server wi
 
 ## 🎯 Current Goals
 
-✔ Master React.js
-
-📚 Learn Next.js deeply
-
-🚀 Build production-level projects
-
-💼 Grow as a Frontend Engineer
+Build production-level projects
+Grow as a Frontend Engineer
+Grow as a Software Engineer
 
 ---
 
